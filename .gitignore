@@ -1,0 +1,21 @@
+# Local research inputs and downloaded model weights
+/movie_dataset_public_final/
+/.models/
+
+# Locally generated reports and specifications
+/output/
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local settings and temporary files
+.env
+.env.*
+!.env.example
+.DS_Store
+tmp/

@@ -1,0 +1,181 @@
+mode,sign,segment,aspect,share,ratings,users,movies
+concordant,positive,1,Acting and casting,0.4254395008382885,29597,7546,1036
+concordant,positive,1,Action set pieces,0.01774548485086272,29597,7546,1036
+concordant,positive,1,Characterization,0.02481396982575823,29597,7546,1036
+concordant,positive,1,Cinematography and design,0.07257939902556705,29597,7546,1036
+concordant,positive,1,Direction,0.04268579669447631,29597,7546,1036
+concordant,positive,1,Effects and animation,0.04680686637690376,29597,7546,1036
+concordant,positive,1,Family audience fit,0.027203544406174097,29597,7546,1036
+concordant,positive,1,Horror and scare appeal,0.013671000059064227,29597,7546,1036
+concordant,positive,1,Humor,0.13917002164772196,29597,7546,1036
+concordant,positive,1,Music and sound,0.05880724312000892,29597,7546,1036
+concordant,positive,1,Originality and adaptation,0.029346155366727265,29597,7546,1036
+concordant,positive,1,Pacing and runtime,0.015681483211259097,29597,7546,1036
+concordant,positive,1,Plot and resolution,0.06399820950081155,29597,7546,1036
+concordant,positive,1,Relationships and chemistry,0.011569590632651608,29597,7546,1036
+concordant,positive,1,Screenwriting and dialogue,0.01048173444372429,29597,7546,1036
+concordant,positive,2,Acting and casting,0.4254224446793867,27651,6639,1010
+concordant,positive,2,Action set pieces,0.011826731764542355,27651,6639,1010
+concordant,positive,2,Characterization,0.022956193871609628,27651,6639,1010
+concordant,positive,2,Cinematography and design,0.09021354349763479,27651,6639,1010
+concordant,positive,2,Direction,0.05208329540256482,27651,6639,1010
+concordant,positive,2,Effects and animation,0.03626057283338635,27651,6639,1010
+concordant,positive,2,Family audience fit,0.014446412886598835,27651,6639,1010
+concordant,positive,2,Horror and scare appeal,0.016758103682208095,27651,6639,1010
+concordant,positive,2,Humor,0.1406631068155783,27651,6639,1010
+concordant,positive,2,Music and sound,0.0643485144220026,27651,6639,1010
+concordant,positive,2,Originality and adaptation,0.01968295408342219,27651,6639,1010
+concordant,positive,2,Pacing and runtime,0.017757816419571405,27651,6639,1010
+concordant,positive,2,Plot and resolution,0.06311495939470355,27651,6639,1010
+concordant,positive,2,Relationships and chemistry,0.01276085636187878,27651,6639,1010
+concordant,positive,2,Screenwriting and dialogue,0.011704493884910716,27651,6639,1010
+concordant,negative,1,Acting and casting,0.2321551641033279,7462,3309,891
+concordant,negative,1,Action set pieces,0.017954089399149265,7462,3309,891
+concordant,negative,1,Characterization,0.04533317867670766,7462,3309,891
+concordant,negative,1,Cinematography and design,0.015951232472029727,7462,3309,891
+concordant,negative,1,Direction,0.025840492784445154,7462,3309,891
+concordant,negative,1,Effects and animation,0.035531860795794776,7462,3309,891
+concordant,negative,1,Family audience fit,0.030141171434343843,7462,3309,891
+concordant,negative,1,Horror and scare appeal,0.021238334592909375,7462,3309,891
+concordant,negative,1,Humor,0.23029948825355825,7462,3309,891
+concordant,negative,1,Music and sound,0.04817252196269467,7462,3309,891
+concordant,negative,1,Originality and adaptation,0.06304990823974774,7462,3309,891
+concordant,negative,1,Pacing and runtime,0.07949822991192042,7462,3309,891
+concordant,negative,1,Plot and resolution,0.10161625211720889,7462,3309,891
+concordant,negative,1,Relationships and chemistry,0.017434207472383712,7462,3309,891
+concordant,negative,1,Screenwriting and dialogue,0.035783867783778185,7462,3309,891
+concordant,negative,2,Acting and casting,0.23693285748598988,10607,3679,970
+concordant,negative,2,Action set pieces,0.02330543413038252,10607,3679,970
+concordant,negative,2,Characterization,0.0554705808620091,10607,3679,970
+concordant,negative,2,Cinematography and design,0.017350820802357274,10607,3679,970
+concordant,negative,2,Direction,0.025922197326141372,10607,3679,970
+concordant,negative,2,Effects and animation,0.03399933785787218,10607,3679,970
+concordant,negative,2,Family audience fit,0.0259522429327395,10607,3679,970
+concordant,negative,2,Horror and scare appeal,0.02297363832273364,10607,3679,970
+concordant,negative,2,Humor,0.2189816175406072,10607,3679,970
+concordant,negative,2,Music and sound,0.04247451035590597,10607,3679,970
+concordant,negative,2,Originality and adaptation,0.06536089898383257,10607,3679,970
+concordant,negative,2,Pacing and runtime,0.07503640560099038,10607,3679,970
+concordant,negative,2,Plot and resolution,0.1027622720729571,10607,3679,970
+concordant,negative,2,Relationships and chemistry,0.015495759563563942,10607,3679,970
+concordant,negative,2,Screenwriting and dialogue,0.037981426161916694,10607,3679,970
+all_coded,positive,1,Acting and casting,0.40679026327460815,32611,7747,1121
+all_coded,positive,1,Action set pieces,0.016378322019736633,32611,7747,1121
+all_coded,positive,1,Characterization,0.02862531072350594,32611,7747,1121
+all_coded,positive,1,Cinematography and design,0.061850302282510226,32611,7747,1121
+all_coded,positive,1,Direction,0.039950981574991516,32611,7747,1121
+all_coded,positive,1,Effects and animation,0.04528543790369966,32611,7747,1121
+all_coded,positive,1,Family audience fit,0.03162421179822339,32611,7747,1121
+all_coded,positive,1,Horror and scare appeal,0.013759201526031942,32611,7747,1121
+all_coded,positive,1,Humor,0.1348541160443007,32611,7747,1121
+all_coded,positive,1,Music and sound,0.0565251154309528,32611,7747,1121
+all_coded,positive,1,Originality and adaptation,0.037183535970773104,32611,7747,1121
+all_coded,positive,1,Pacing and runtime,0.03320599155862818,32611,7747,1121
+all_coded,positive,1,Plot and resolution,0.06832798596992175,32611,7747,1121
+all_coded,positive,1,Relationships and chemistry,0.013018413868057275,32611,7747,1121
+all_coded,positive,1,Screenwriting and dialogue,0.0126208100540589,32611,7747,1121
+all_coded,positive,2,Acting and casting,0.41675663896489046,30623,6779,1100
+all_coded,positive,2,Action set pieces,0.010878589221630269,30623,6779,1100
+all_coded,positive,2,Characterization,0.025559510630564435,30623,6779,1100
+all_coded,positive,2,Cinematography and design,0.07740566508790261,30623,6779,1100
+all_coded,positive,2,Direction,0.04948011460602178,30623,6779,1100
+all_coded,positive,2,Effects and animation,0.0341169016835243,30623,6779,1100
+all_coded,positive,2,Family audience fit,0.019400851588227557,30623,6779,1100
+all_coded,positive,2,Horror and scare appeal,0.016556881546352813,30623,6779,1100
+all_coded,positive,2,Humor,0.13328816287784975,30623,6779,1100
+all_coded,positive,2,Music and sound,0.06457384709074097,30623,6779,1100
+all_coded,positive,2,Originality and adaptation,0.028124782521334563,30623,6779,1100
+all_coded,positive,2,Pacing and runtime,0.030671907444323004,30623,6779,1100
+all_coded,positive,2,Plot and resolution,0.06481497922504843,30623,6779,1100
+all_coded,positive,2,Relationships and chemistry,0.01452314025001422,30623,6779,1100
+all_coded,positive,2,Screenwriting and dialogue,0.0138480272615744,30623,6779,1100
+all_coded,negative,1,Acting and casting,0.28197484113195537,7902,3417,957
+all_coded,negative,1,Action set pieces,0.02105922118160461,7902,3417,957
+all_coded,negative,1,Characterization,0.04253047112383325,7902,3417,957
+all_coded,negative,1,Cinematography and design,0.029775988881333634,7902,3417,957
+all_coded,negative,1,Direction,0.02748522595855885,7902,3417,957
+all_coded,negative,1,Effects and animation,0.04256455421772022,7902,3417,957
+all_coded,negative,1,Family audience fit,0.027865050666478475,7902,3417,957
+all_coded,negative,1,Horror and scare appeal,0.019970520173907366,7902,3417,957
+all_coded,negative,1,Humor,0.2114702465423852,7902,3417,957
+all_coded,negative,1,Music and sound,0.05256826391789219,7902,3417,957
+all_coded,negative,1,Originality and adaptation,0.061889534529428115,7902,3417,957
+all_coded,negative,1,Pacing and runtime,0.053455022232327926,7902,3417,957
+all_coded,negative,1,Plot and resolution,0.08610439901187644,7902,3417,957
+all_coded,negative,1,Relationships and chemistry,0.017326897843854695,7902,3417,957
+all_coded,negative,1,Screenwriting and dialogue,0.02395976258684319,7902,3417,957
+all_coded,negative,2,Acting and casting,0.29062700504639033,11305,3801,1043
+all_coded,negative,2,Action set pieces,0.0270137381149255,11305,3801,1043
+all_coded,negative,2,Characterization,0.053224423741148906,11305,3801,1043
+all_coded,negative,2,Cinematography and design,0.027245311344614657,11305,3801,1043
+all_coded,negative,2,Direction,0.024326646834955955,11305,3801,1043
+all_coded,negative,2,Effects and animation,0.04832373820685382,11305,3801,1043
+all_coded,negative,2,Family audience fit,0.024154172652801825,11305,3801,1043
+all_coded,negative,2,Horror and scare appeal,0.019877965997141662,11305,3801,1043
+all_coded,negative,2,Humor,0.19607179743635772,11305,3801,1043
+all_coded,negative,2,Music and sound,0.05097924603512577,11305,3801,1043
+all_coded,negative,2,Originality and adaptation,0.06329994703692239,11305,3801,1043
+all_coded,negative,2,Pacing and runtime,0.04741011248631457,11305,3801,1043
+all_coded,negative,2,Plot and resolution,0.08431478114164445,11305,3801,1043
+all_coded,negative,2,Relationships and chemistry,0.016557058968273856,11305,3801,1043
+all_coded,negative,2,Screenwriting and dialogue,0.026574054956528533,11305,3801,1043
+concordant_min4,positive,1,Acting and casting,0.38624928530546354,15103,5865,539
+concordant_min4,positive,1,Action set pieces,0.016011140171237774,15103,5865,539
+concordant_min4,positive,1,Characterization,0.018218929765624968,15103,5865,539
+concordant_min4,positive,1,Cinematography and design,0.0646814748589073,15103,5865,539
+concordant_min4,positive,1,Direction,0.04609595564495344,15103,5865,539
+concordant_min4,positive,1,Effects and animation,0.05402403615584713,15103,5865,539
+concordant_min4,positive,1,Family audience fit,0.030163723703771503,15103,5865,539
+concordant_min4,positive,1,Horror and scare appeal,0.019578414527334543,15103,5865,539
+concordant_min4,positive,1,Humor,0.16640377389517053,15103,5865,539
+concordant_min4,positive,1,Music and sound,0.060059988094070635,15103,5865,539
+concordant_min4,positive,1,Originality and adaptation,0.034822074045767114,15103,5865,539
+concordant_min4,positive,1,Pacing and runtime,0.01427978027280684,15103,5865,539
+concordant_min4,positive,1,Plot and resolution,0.06758839179832538,15103,5865,539
+concordant_min4,positive,1,Relationships and chemistry,0.011404931783425986,15103,5865,539
+concordant_min4,positive,1,Screenwriting and dialogue,0.01041809997729319,15103,5865,539
+concordant_min4,positive,2,Acting and casting,0.37374878716213983,12530,5066,511
+concordant_min4,positive,2,Action set pieces,0.012323162180696795,12530,5066,511
+concordant_min4,positive,2,Characterization,0.018022583736835556,12530,5066,511
+concordant_min4,positive,2,Cinematography and design,0.08635129069723312,12530,5066,511
+concordant_min4,positive,2,Direction,0.05587343891373176,12530,5066,511
+concordant_min4,positive,2,Effects and animation,0.04411134703899073,12530,5066,511
+concordant_min4,positive,2,Family audience fit,0.01599786033324805,12530,5066,511
+concordant_min4,positive,2,Horror and scare appeal,0.02321766803360323,12530,5066,511
+concordant_min4,positive,2,Humor,0.17792441990736146,12530,5066,511
+concordant_min4,positive,2,Music and sound,0.060179221551313895,12530,5066,511
+concordant_min4,positive,2,Originality and adaptation,0.024012875484165266,12530,5066,511
+concordant_min4,positive,2,Pacing and runtime,0.013116994567177829,12530,5066,511
+concordant_min4,positive,2,Plot and resolution,0.07165517172621887,12530,5066,511
+concordant_min4,positive,2,Relationships and chemistry,0.010359998470839462,12530,5066,511
+concordant_min4,positive,2,Screenwriting and dialogue,0.013105180196444233,12530,5066,511
+concordant_min4,negative,1,Acting and casting,0.2187317440776049,4344,2340,500
+concordant_min4,negative,1,Action set pieces,0.016958923842787,4344,2340,500
+concordant_min4,negative,1,Characterization,0.04022338221809054,4344,2340,500
+concordant_min4,negative,1,Cinematography and design,0.006007909610224948,4344,2340,500
+concordant_min4,negative,1,Direction,0.025714714673712304,4344,2340,500
+concordant_min4,negative,1,Effects and animation,0.03610900725061728,4344,2340,500
+concordant_min4,negative,1,Family audience fit,0.03208041378556086,4344,2340,500
+concordant_min4,negative,1,Horror and scare appeal,0.029410937056853433,4344,2340,500
+concordant_min4,negative,1,Humor,0.24903978396375379,4344,2340,500
+concordant_min4,negative,1,Music and sound,0.04629316315815466,4344,2340,500
+concordant_min4,negative,1,Originality and adaptation,0.07381261003770798,4344,2340,500
+concordant_min4,negative,1,Pacing and runtime,0.08448031577567425,4344,2340,500
+concordant_min4,negative,1,Plot and resolution,0.09402398874003419,4344,2340,500
+concordant_min4,negative,1,Relationships and chemistry,0.014692244462319159,4344,2340,500
+concordant_min4,negative,1,Screenwriting and dialogue,0.032420861346905194,4344,2340,500
+concordant_min4,negative,2,Acting and casting,0.22600768697223667,6180,2695,541
+concordant_min4,negative,2,Action set pieces,0.017884472693255177,6180,2695,541
+concordant_min4,negative,2,Characterization,0.04432006989742181,6180,2695,541
+concordant_min4,negative,2,Cinematography and design,0.005382306397393093,6180,2695,541
+concordant_min4,negative,2,Direction,0.027898748338514547,6180,2695,541
+concordant_min4,negative,2,Effects and animation,0.03968549100921225,6180,2695,541
+concordant_min4,negative,2,Family audience fit,0.02441771624767332,6180,2695,541
+concordant_min4,negative,2,Horror and scare appeal,0.031506075534523593,6180,2695,541
+concordant_min4,negative,2,Humor,0.23647108547456785,6180,2695,541
+concordant_min4,negative,2,Music and sound,0.0421050716188645,6180,2695,541
+concordant_min4,negative,2,Originality and adaptation,0.07890745899250938,6180,2695,541
+concordant_min4,negative,2,Pacing and runtime,0.08076784499218209,6180,2695,541
+concordant_min4,negative,2,Plot and resolution,0.09972181207673754,6180,2695,541
+concordant_min4,negative,2,Relationships and chemistry,0.012859420758758122,6180,2695,541
+concordant_min4,negative,2,Screenwriting and dialogue,0.03206473899614975,6180,2695,541

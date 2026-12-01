@@ -1,0 +1,16 @@
+bertopic
+joblib
+matplotlib
+numpy
+orjson
+pandas
+pypdf
+reportlab
+scikit-learn
+scipy
+sentence-transformers
+spacy
+threadpoolctl
+torch
+transformers
+vaderSentiment

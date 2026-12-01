@@ -1,0 +1,35 @@
+{
+  "closer": "One unambiguous numeric value, /10 or out of 10, ending within the last 100 characters. >=7 is positive; <=4 is negative.",
+  "original_probability": {
+    "total": 2880,
+    "classified": 2749,
+    "classified_fraction": 0.9545138888888889,
+    "agreement": 0.9123317570025464,
+    "per_class": {
+      "0": {
+        "n": 476,
+        "agreement": 0.8739495798319328
+      },
+      "1": {
+        "n": 2273,
+        "agreement": 0.9203695556533216
+      }
+    }
+  },
+  "redacted_probability": {
+    "total": 2880,
+    "classified": 2760,
+    "classified_fraction": 0.9583333333333334,
+    "agreement": 0.9141304347826087,
+    "per_class": {
+      "0": {
+        "n": 478,
+        "agreement": 0.8807531380753139
+      },
+      "1": {
+        "n": 2282,
+        "agreement": 0.9211218229623137
+      }
+    }
+  }
+}

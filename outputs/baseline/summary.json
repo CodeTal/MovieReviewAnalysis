@@ -1,0 +1,20 @@
+{
+  "n_reviews": 2624608,
+  "projector_training_reviews": 40000,
+  "vocabulary": 44037,
+  "dimensions": 96,
+  "svd_explained_variance_ratio": 0.07482574880123138,
+  "reviews_with_no_in_vocabulary_terms": 3,
+  "n_movies": 52081,
+  "topics": 64,
+  "seed": 2021,
+  "python_packages": {
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.1",
+    "bertopic": "0.17.4",
+    "orjson": "3.13.0"
+  },
+  "cluster_epochs": 2,
+  "input_size_bytes": 3925759538,
+  "line_index": "zero-based numpy index = 1-based raw review line number minus one"
+}

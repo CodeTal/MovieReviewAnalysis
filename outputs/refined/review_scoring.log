@@ -1,0 +1,25 @@
+Scoring 64,561 candidate reviews on mps
+You're using a DistilBertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+Scored 3,072
+Scored 6,144
+Scored 9,216
+Scored 12,288
+Scored 15,360
+Scored 18,432
+Scored 21,504
+Scored 24,576
+Scored 27,648
+Scored 30,720
+Scored 33,792
+Scored 36,864
+Scored 39,936
+Scored 43,008
+Scored 46,080
+Scored 49,152
+Scored 52,224
+Scored 55,296
+Scored 58,368
+Scored 61,440
+Scored 64,512
+Scored 64,561
+Balanced sample: 20,956 reviews, 1,429 movies

@@ -1,0 +1,23 @@
+{
+  "total": 104552,
+  "no_reference": 73145,
+  "conflicts": 5080,
+  "assigned": 26327,
+  "counts": {
+    "Acting and casting": 9682,
+    "Plot and resolution": 3733,
+    "Humor": 2692,
+    "Direction": 2331,
+    "Screenwriting and dialogue": 1768,
+    "Originality and adaptation": 1121,
+    "Effects and animation": 964,
+    "Music and sound": 850,
+    "Pacing and runtime": 844,
+    "Cinematography and design": 615,
+    "Horror and scare appeal": 523,
+    "Relationships and chemistry": 489,
+    "Action set pieces": 370,
+    "Family audience fit": 209,
+    "Characterization": 136
+  }
+}

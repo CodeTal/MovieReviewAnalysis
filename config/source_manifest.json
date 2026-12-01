@@ -1,0 +1,34 @@
+{
+  "readme.txt": {
+    "bytes": 13215,
+    "sha256": "322231468f30c29e535e604768921a296583041d290340c2683d8e7645117bf8"
+  },
+  "raw/metadata.json": {
+    "bytes": 20883498,
+    "sha256": "f2997f2e42cd5a4e37e659f3813ad69d8db6ba1e56249d1d6bf26afeb5d66f22"
+  },
+  "raw/metadata_updated.json": {
+    "bytes": 17946507,
+    "sha256": "c40137f30cc167271599bf9e97fc7c6b59373d0de5c0bdf7b06ec076d555d1be"
+  },
+  "raw/ratings.json": {
+    "bytes": 1478955168,
+    "sha256": "5c1401172d39604b0bf767b9e4d59ca8a62aef87e9ef2bbc985ea305badac8b3"
+  },
+  "raw/reviews.json": {
+    "bytes": 3925759538,
+    "sha256": "7c803db898e82042517d9e937291b6f9eba618779a0f869bcc10243b17e2c779"
+  },
+  "raw/tag_count.json": {
+    "bytes": 9789412,
+    "sha256": "188651a2162d69d67e2227adcbd83da957b2d25c80e10af0b2416093f95861fb"
+  },
+  "raw/tags.json": {
+    "bytes": 38290,
+    "sha256": "6b14a52eda53077fd4053f860e2a75fbd9d2c20e6812dc3bcdf1d3e217a681dd"
+  },
+  "scores/tagdl.csv": {
+    "bytes": 319653242,
+    "sha256": "8a890633bd43d16fd3092f34fa68b284abea47c861355a4f2e213be061c1348a"
+  }
+}

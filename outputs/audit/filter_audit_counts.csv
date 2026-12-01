@@ -1,0 +1,13 @@
+rater,keep,judgment,n
+a,False,aspect,9
+a,False,other,23
+a,False,overall,8
+a,True,aspect,26
+a,True,other,4
+a,True,overall,10
+b,False,aspect,9
+b,False,other,22
+b,False,overall,9
+b,True,aspect,25
+b,True,other,4
+b,True,overall,11

@@ -1,0 +1,12 @@
+{
+  "n_chunks": 36127,
+  "n_multichunk": 9837,
+  "n_content_tokens": 6731308,
+  "device": "mps",
+  "n_reviews": 20956,
+  "n_movies": 1429,
+  "topics": 96,
+  "seed": 202112,
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "max_wordpieces_per_chunk": 254
+}

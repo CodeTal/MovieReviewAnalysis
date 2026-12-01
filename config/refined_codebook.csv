@@ -1,0 +1,16 @@
+aspect,include,boundary
+Acting and casting,"Performances, suitability for a role, acting ensemble, delivery, and casting.",A character's writing or relationships belong under narrative aspects when explicitly evaluated.
+Plot and resolution,"Story construction, narrative interest, coherence, predictability, twists, and the ending.",Language in the screenplay is grouped with writing; judgments about speed are grouped with pacing.
+Characterization,"Development, plausibility, depth, and appeal of fictional characters.",An actor's ability to convey a role is grouped with performance.
+Screenwriting and dialogue,"The screenplay, dialogue, and quality of writing as a craft.",Evaluation of how events unfold belongs with plot.
+Direction,"The director's choices, control, and execution of a film.",A directed-by mention alone gives insufficient evidence of evaluation.
+Pacing and runtime,"Speed, duration, sustained momentum, sections dragging or moving too quickly.",A bare judgment that a film is boring gives insufficient evidence of pacing.
+Cinematography and design,"Framing, photography, color, sets, costumes, visual style and scenic composition.",Animation and special effects form their own aspect.
+Music and sound,"Scores, songs, performers' musical work, sound, and the fit of music to scenes.","These clusters emphasize music, so coverage of sound editing is limited."
+Humor,"Whether comedy, jokes, comic timing, or attempts to make viewers laugh work.",Genre labels alone give insufficient evidence of an assessment.
+Effects and animation,"Quality or credibility of special effects, CG, practical effects, and animation craft.",The fact that a movie is animated gives insufficient evidence of craft.
+Action set pieces,"Execution and excitement of fights, battles, stunts, and action scenes.",Military or crime subject matter gives insufficient evidence of evaluated action.
+Originality and adaptation,"Novelty, resemblance to earlier works, and comparisons with originals, sequels or remakes.",Comparisons of release formats or awards are outside this code.
+Horror and scare appeal,"How horror works for a viewer, including scares, creepiness and genre effectiveness.","The cluster also picks up general opinions about horror films, so it is broader than fear intensity."
+Relationships and chemistry,"Credibility, emotional force, and chemistry of screen relationships.",Events in a love story without evaluative language are outside this code.
+Family audience fit,"Age suitability, appeal to children or adults, and family viewing.",The presence of a child character alone gives insufficient evidence of audience fit.

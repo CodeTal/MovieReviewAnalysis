@@ -1,0 +1,88 @@
+{
+  "model": "MoritzLaurer/deberta-v3-base-zeroshot-v2.0",
+  "revision": "8e7e5af5983a0ddb1a5b45a38b129ab69e2258e8",
+  "threshold": 0.5,
+  "device": "mps",
+  "n_scored": 41363,
+  "n_confirmed": 29477,
+  "n_truncated": 0,
+  "per_aspect": {
+    "Acting and casting": {
+      "sum": 10013,
+      "count": 12121
+    },
+    "Action set pieces": {
+      "sum": 372,
+      "count": 855
+    },
+    "Characterization": {
+      "sum": 996,
+      "count": 1063
+    },
+    "Cinematography and design": {
+      "sum": 1302,
+      "count": 1926
+    },
+    "Direction": {
+      "sum": 950,
+      "count": 1299
+    },
+    "Effects and animation": {
+      "sum": 761,
+      "count": 999
+    },
+    "Family audience fit": {
+      "sum": 678,
+      "count": 1162
+    },
+    "Horror and scare appeal": {
+      "sum": 1049,
+      "count": 1678
+    },
+    "Humor": {
+      "sum": 5472,
+      "count": 6245
+    },
+    "Music and sound": {
+      "sum": 1744,
+      "count": 2528
+    },
+    "Originality and adaptation": {
+      "sum": 1326,
+      "count": 3200
+    },
+    "Pacing and runtime": {
+      "sum": 1138,
+      "count": 1690
+    },
+    "Plot and resolution": {
+      "sum": 2475,
+      "count": 4790
+    },
+    "Relationships and chemistry": {
+      "sum": 566,
+      "count": 1046
+    },
+    "Screenwriting and dialogue": {
+      "sum": 635,
+      "count": 761
+    }
+  },
+  "hypotheses": {
+    "Acting and casting": "The reviewer evaluates an acting performance or how well someone was cast.",
+    "Plot and resolution": "The reviewer evaluates how well the story, its twists, or its ending works.",
+    "Characterization": "The reviewer evaluates how well the film develops or portrays its fictional characters.",
+    "Screenwriting and dialogue": "The reviewer evaluates the quality of the script or the dialogue.",
+    "Direction": "The reviewer evaluates the director's choices or skill in directing this film.",
+    "Pacing and runtime": "The reviewer evaluates the film's pace, duration, or ability to sustain momentum.",
+    "Cinematography and design": "The reviewer evaluates the cinematography, visual style, settings, or costume design.",
+    "Music and sound": "The reviewer evaluates the music, songs, soundtrack, or sound design.",
+    "Humor": "The reviewer evaluates how well the movie's comedy, jokes, or comic timing works.",
+    "Effects and animation": "The reviewer evaluates the quality of the animation or special effects.",
+    "Action set pieces": "The reviewer evaluates how well the fight scenes, stunts, chases, or action sequences work.",
+    "Originality and adaptation": "The reviewer evaluates the movie's originality or how well it compares with the work it adapts or follows.",
+    "Horror and scare appeal": "The reviewer evaluates how well the movie works as horror or how scary it is.",
+    "Relationships and chemistry": "The reviewer evaluates the chemistry or credibility of a relationship on screen.",
+    "Family audience fit": "The reviewer evaluates whether the movie suits children, families, or particular ages."
+  }
+}

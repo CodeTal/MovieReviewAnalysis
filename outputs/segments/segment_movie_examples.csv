@@ -1,0 +1,21 @@
+segment,item_id,direction,residual_delta,group_ratings,other_ratings,title
+1,3997,higher,1.1838293797977437,41,39,Dungeons & Dragons (2000)
+1,2815,higher,1.168512154414976,43,37,Iron Eagle (1986)
+1,3004,higher,1.0939931195517065,32,28,"Bachelor, The (1999)"
+1,5501,higher,1.0706123919358934,23,20,"Master of Disguise, The (2002)"
+1,6888,higher,1.0491585472927354,86,62,Scary Movie 3 (2003)
+1,140267,lower,-0.9320578774967718,22,53,The Witch (2015)
+1,133771,lower,-0.8953507416545203,36,72,The Lobster (2015)
+1,3741,lower,-0.8403732344204213,31,82,Badlands (1973)
+1,233,lower,-0.8302601125141577,41,99,Exotica (1994)
+1,1173,lower,-0.8298102261786209,36,75,"Cook the Thief His Wife & Her Lover, The (1989)"
+2,140267,higher,0.9320578774967718,53,22,The Witch (2015)
+2,133771,higher,0.8953507416545203,72,36,The Lobster (2015)
+2,3741,higher,0.8403732344204213,82,31,Badlands (1973)
+2,233,higher,0.8302601125141577,99,41,Exotica (1994)
+2,1173,higher,0.8298102261786209,75,36,"Cook the Thief His Wife & Her Lover, The (1989)"
+2,3997,lower,-1.1838293797977437,39,41,Dungeons & Dragons (2000)
+2,2815,lower,-1.168512154414976,37,43,Iron Eagle (1986)
+2,3004,lower,-1.0939931195517065,28,32,"Bachelor, The (1999)"
+2,5501,lower,-1.0706123919358934,20,23,"Master of Disguise, The (2002)"
+2,6888,lower,-1.0491585472927354,62,86,Scary Movie 3 (2003)

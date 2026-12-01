@@ -1,0 +1,28 @@
+You're using a BertTokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+Encoded 1,024/20,956 original reviews
+Encoded 2,048/20,956 original reviews
+Encoded 3,072/20,956 original reviews
+Encoded 4,096/20,956 original reviews
+Encoded 5,120/20,956 original reviews
+Encoded 6,144/20,956 original reviews
+Encoded 7,168/20,956 original reviews
+Encoded 8,192/20,956 original reviews
+Encoded 9,216/20,956 original reviews
+Encoded 10,240/20,956 original reviews
+Encoded 11,264/20,956 original reviews
+Encoded 12,288/20,956 original reviews
+Encoded 13,312/20,956 original reviews
+Encoded 14,336/20,956 original reviews
+Encoded 15,360/20,956 original reviews
+Encoded 16,384/20,956 original reviews
+Encoded 17,408/20,956 original reviews
+Encoded 18,432/20,956 original reviews
+Encoded 19,456/20,956 original reviews
+Encoded 20,480/20,956 original reviews
+Encoded 20,956/20,956 original reviews
+2026-12-01 15:57:28,418 - BERTopic - Dimensionality - Fitting the dimensionality reduction algorithm
+2026-12-01 15:57:28,442 - BERTopic - Dimensionality - Completed ✓
+2026-12-01 15:57:28,445 - BERTopic - Cluster - Start clustering the reduced embeddings
+2026-12-01 15:57:28,725 - BERTopic - Cluster - Completed ✓
+2026-12-01 15:57:28,727 - BERTopic - Representation - Fine-tuning topics using representation models.
+2026-12-01 15:57:31,847 - BERTopic - Representation - Completed ✓

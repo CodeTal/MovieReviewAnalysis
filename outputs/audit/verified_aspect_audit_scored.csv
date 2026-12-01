@@ -1,0 +1,181 @@
+review_id,sentence_id,acceptable,local_sign,aspect,sentence_sign,aspect_match,direction_match,sentence_weight,rater
+2132495,0,Action set pieces,negative,Action set pieces,negative,True,True,62.0,a
+2587869,8,Family audience fit,positive,Family audience fit,positive,True,True,113.0,a
+2512909,2,Plot and resolution,negative,Plot and resolution,negative,True,True,412.5,a
+1668094,7,Music and sound,positive,Music and sound,positive,True,True,290.6666666666667,a
+1394784,6,Direction|Acting and casting|Cinematography and design,positive,Direction,positive,True,True,158.33333333333334,a
+2131860,31,Relationships and chemistry|Screenwriting and dialogue,uncertain,Screenwriting and dialogue,positive,True,False,105.83333333333333,a
+103790,7,Action set pieces,positive,Action set pieces,positive,True,True,62.0,a
+2487275,1,Pacing and runtime|Effects and animation,uncertain,Pacing and runtime,negative,True,False,189.66666666666666,a
+679908,5,Acting and casting|Humor,positive,Humor,positive,True,True,912.0,a
+315759,26,,uncertain,Relationships and chemistry,positive,False,False,94.33333333333333,a
+692984,21,Family audience fit|Characterization,positive,Family audience fit,positive,True,True,113.0,a
+10261,5,Acting and casting,uncertain,Acting and casting,positive,True,False,1668.8333333333333,a
+1251783,4,Plot and resolution|Characterization,negative,Plot and resolution,negative,True,True,412.5,a
+160644,19,Action set pieces,positive,Action set pieces,positive,True,True,62.0,a
+197919,8,Pacing and runtime,negative,Pacing and runtime,negative,True,True,189.66666666666666,a
+1344000,4,Acting and casting,positive,Acting and casting,positive,True,True,1668.8333333333333,a
+921425,7,Effects and animation,positive,Effects and animation,positive,True,True,126.83333333333333,a
+744405,18,Characterization,positive,Relationships and chemistry,positive,False,True,94.33333333333333,a
+1936893,13,Cinematography and design|Effects and animation,positive,Effects and animation,positive,True,True,126.83333333333333,a
+1346975,0,Originality and adaptation|Cinematography and design|Acting and casting|Music and sound,uncertain,Originality and adaptation,positive,True,False,221.0,a
+2556786,4,Effects and animation|Humor,positive,Effects and animation,positive,True,True,126.83333333333333,a
+979614,3,Cinematography and design,uncertain,Cinematography and design,negative,True,False,217.0,a
+473742,2,Originality and adaptation,positive,Direction,positive,False,True,158.33333333333334,a
+924744,13,Action set pieces,positive,Action set pieces,positive,True,True,62.0,a
+343032,19,Plot and resolution|Pacing and runtime,positive,Pacing and runtime,positive,True,True,189.66666666666666,a
+2487611,10,,uncertain,Relationships and chemistry,negative,False,False,94.33333333333333,a
+1721476,14,Horror and scare appeal,negative,Horror and scare appeal,negative,True,True,174.83333333333334,a
+2502484,18,Acting and casting|Characterization,uncertain,Acting and casting,negative,True,False,1668.8333333333333,a
+636639,13,Relationships and chemistry|Acting and casting,positive,Relationships and chemistry,positive,True,True,94.33333333333333,a
+2527552,39,Screenwriting and dialogue|Acting and casting|Cinematography and design|Effects and animation,uncertain,Screenwriting and dialogue,positive,True,False,105.83333333333333,a
+1089470,7,Family audience fit,positive,Family audience fit,positive,True,True,113.0,a
+9464,2,,uncertain,Relationships and chemistry,negative,False,False,94.33333333333333,a
+99451,3,Plot and resolution|Relationships and chemistry|Humor,positive,Plot and resolution,positive,True,True,412.5,a
+614595,27,Horror and scare appeal,positive,Horror and scare appeal,positive,True,True,174.83333333333334,a
+2428520,0,Originality and adaptation,positive,Originality and adaptation,positive,True,True,221.0,a
+931437,0,,positive,Family audience fit,positive,False,True,113.0,a
+292634,3,,uncertain,Horror and scare appeal,negative,False,False,174.83333333333334,a
+195235,39,Acting and casting,positive,Acting and casting,positive,True,True,1668.8333333333333,a
+1494113,3,Horror and scare appeal|Originality and adaptation,positive,Horror and scare appeal,positive,True,True,174.83333333333334,a
+1910882,0,Effects and animation|Cinematography and design|Plot and resolution|Pacing and runtime,uncertain,Effects and animation,negative,True,False,126.83333333333333,a
+2534844,3,Direction|Screenwriting and dialogue|Humor,positive,Direction,positive,True,True,158.33333333333334,a
+2257257,5,Plot and resolution,positive,Characterization,positive,False,True,166.0,a
+539814,8,Screenwriting and dialogue,positive,Screenwriting and dialogue,positive,True,True,105.83333333333333,a
+2424476,11,Cinematography and design,negative,Cinematography and design,negative,True,True,217.0,a
+595514,16,Humor,negative,Humor,negative,True,True,912.0,a
+751581,13,,negative,Music and sound,negative,False,True,290.6666666666667,a
+616906,2,Cinematography and design,positive,Cinematography and design,positive,True,True,217.0,a
+152820,14,Effects and animation|Horror and scare appeal,positive,Horror and scare appeal,positive,True,True,174.83333333333334,a
+1814650,5,Effects and animation|Cinematography and design,uncertain,Effects and animation,positive,True,False,126.83333333333333,a
+2000981,5,Humor,negative,Humor,negative,True,True,912.0,a
+335409,10,Characterization,positive,Characterization,positive,True,True,166.0,a
+2242329,11,Characterization,positive,Characterization,positive,True,True,166.0,a
+1418421,5,Cinematography and design,positive,Cinematography and design,positive,True,True,217.0,a
+1152375,10,Screenwriting and dialogue|Originality and adaptation,negative,Direction,negative,False,True,158.33333333333334,a
+236328,18,Cinematography and design,positive,Cinematography and design,negative,True,False,217.0,a
+771082,8,Plot and resolution|Originality and adaptation|Direction,negative,Plot and resolution,negative,True,True,412.5,a
+2423679,4,Originality and adaptation,positive,Originality and adaptation,positive,True,True,221.0,a
+1175722,18,Humor,positive,Humor,positive,True,True,912.0,a
+626352,15,Originality and adaptation,negative,Originality and adaptation,negative,True,True,221.0,a
+1362437,13,Action set pieces,positive,Action set pieces,positive,True,True,62.0,a
+1254050,12,Direction|Music and sound,positive,Music and sound,positive,True,True,290.6666666666667,a
+1008847,16,Music and sound,negative,Music and sound,negative,True,True,290.6666666666667,a
+1494521,6,Screenwriting and dialogue|Characterization|Humor,positive,Screenwriting and dialogue,positive,True,True,105.83333333333333,a
+2452389,4,Characterization,negative,Characterization,negative,True,True,166.0,a
+2304040,3,Acting and casting|Humor,positive,Acting and casting,positive,True,True,1668.8333333333333,a
+415661,0,Pacing and runtime,negative,Pacing and runtime,negative,True,True,189.66666666666666,a
+1278527,6,Pacing and runtime|Horror and scare appeal,positive,Originality and adaptation,positive,False,True,221.0,a
+736859,19,Pacing and runtime|Plot and resolution|Direction,positive,Pacing and runtime,positive,True,True,189.66666666666666,a
+1210863,5,Plot and resolution|Originality and adaptation|Cinematography and design|Music and sound,positive,Cinematography and design,positive,True,True,217.0,a
+2385490,4,Characterization,uncertain,Characterization,negative,True,False,166.0,a
+2614181,0,Originality and adaptation,negative,Originality and adaptation,negative,True,True,221.0,a
+3336,10,Screenwriting and dialogue,negative,Screenwriting and dialogue,negative,True,True,105.83333333333333,a
+1338106,6,Plot and resolution,uncertain,Plot and resolution,positive,True,False,412.5,a
+327585,4,,negative,Family audience fit,negative,False,True,113.0,a
+1376863,8,Pacing and runtime,negative,Pacing and runtime,negative,True,True,189.66666666666666,a
+512852,6,Music and sound|Plot and resolution,positive,Music and sound,positive,True,True,290.6666666666667,a
+2120157,1,,negative,Horror and scare appeal,negative,False,True,174.83333333333334,a
+2287830,12,Action set pieces,positive,Action set pieces,positive,True,True,62.0,a
+1172433,9,Family audience fit,negative,Family audience fit,negative,True,True,113.0,a
+2243005,47,Relationships and chemistry,negative,Relationships and chemistry,positive,True,False,94.33333333333333,a
+899523,5,Acting and casting,negative,Acting and casting,negative,True,True,1668.8333333333333,a
+2234628,15,Screenwriting and dialogue,negative,Screenwriting and dialogue,negative,True,True,105.83333333333333,a
+876110,5,Effects and animation,positive,Effects and animation,positive,True,True,126.83333333333333,a
+360519,1,Plot and resolution,positive,Plot and resolution,positive,True,True,412.5,a
+1348777,13,Direction,negative,Direction,negative,True,True,158.33333333333334,a
+977450,3,Characterization,uncertain,Characterization,negative,True,False,166.0,a
+2107928,12,Humor,positive,Humor,negative,True,False,912.0,a
+2265175,1,Plot and resolution|Humor,positive,Humor,positive,True,True,912.0,a
+536307,4,Music and sound,positive,Music and sound,positive,True,True,290.6666666666667,a
+449950,5,Direction|Acting and casting,positive,Direction,positive,True,True,158.33333333333334,a
+2132495,0,Action set pieces,negative,Action set pieces,negative,True,True,62.0,b
+2587869,8,Family audience fit,positive,Family audience fit,positive,True,True,113.0,b
+2512909,2,Plot and resolution,negative,Plot and resolution,negative,True,True,412.5,b
+1668094,7,Music and sound,positive,Music and sound,positive,True,True,290.6666666666667,b
+1394784,6,Direction|Acting and casting|Cinematography and design,positive,Direction,positive,True,True,158.33333333333334,b
+2131860,31,Relationships and chemistry|Screenwriting and dialogue,uncertain,Screenwriting and dialogue,positive,True,False,105.83333333333333,b
+103790,7,Action set pieces,positive,Action set pieces,positive,True,True,62.0,b
+2487275,1,Pacing and runtime|Effects and animation,uncertain,Pacing and runtime,negative,True,False,189.66666666666666,b
+679908,5,Acting and casting,positive,Humor,positive,False,True,912.0,b
+315759,26,,uncertain,Relationships and chemistry,positive,False,False,94.33333333333333,b
+692984,21,Family audience fit,positive,Family audience fit,positive,True,True,113.0,b
+10261,5,Acting and casting,uncertain,Acting and casting,positive,True,False,1668.8333333333333,b
+1251783,4,Characterization|Plot and resolution,negative,Plot and resolution,negative,True,True,412.5,b
+160644,19,Action set pieces,positive,Action set pieces,positive,True,True,62.0,b
+197919,8,Pacing and runtime,negative,Pacing and runtime,negative,True,True,189.66666666666666,b
+1344000,4,Acting and casting,positive,Acting and casting,positive,True,True,1668.8333333333333,b
+921425,7,Effects and animation,positive,Effects and animation,positive,True,True,126.83333333333333,b
+744405,18,Characterization,uncertain,Relationships and chemistry,positive,False,False,94.33333333333333,b
+1936893,13,Cinematography and design|Effects and animation,positive,Effects and animation,positive,True,True,126.83333333333333,b
+1346975,0,Originality and adaptation|Cinematography and design|Acting and casting|Music and sound,uncertain,Originality and adaptation,positive,True,False,221.0,b
+2556786,4,Effects and animation|Humor,positive,Effects and animation,positive,True,True,126.83333333333333,b
+979614,3,Cinematography and design,uncertain,Cinematography and design,negative,True,False,217.0,b
+473742,2,Originality and adaptation,positive,Direction,positive,False,True,158.33333333333334,b
+924744,13,Action set pieces,positive,Action set pieces,positive,True,True,62.0,b
+343032,19,Plot and resolution|Pacing and runtime,positive,Pacing and runtime,positive,True,True,189.66666666666666,b
+2487611,10,,uncertain,Relationships and chemistry,negative,False,False,94.33333333333333,b
+1721476,14,Horror and scare appeal,negative,Horror and scare appeal,negative,True,True,174.83333333333334,b
+2502484,18,Acting and casting|Characterization,uncertain,Acting and casting,negative,True,False,1668.8333333333333,b
+636639,13,Relationships and chemistry,positive,Relationships and chemistry,positive,True,True,94.33333333333333,b
+2527552,39,Screenwriting and dialogue|Acting and casting|Cinematography and design|Effects and animation,uncertain,Screenwriting and dialogue,positive,True,False,105.83333333333333,b
+1089470,7,Family audience fit,positive,Family audience fit,positive,True,True,113.0,b
+9464,2,,uncertain,Relationships and chemistry,negative,False,False,94.33333333333333,b
+99451,3,Plot and resolution|Humor|Relationships and chemistry,positive,Plot and resolution,positive,True,True,412.5,b
+614595,27,Horror and scare appeal,positive,Horror and scare appeal,positive,True,True,174.83333333333334,b
+2428520,0,Originality and adaptation,positive,Originality and adaptation,positive,True,True,221.0,b
+931437,0,,positive,Family audience fit,positive,False,True,113.0,b
+292634,3,,uncertain,Horror and scare appeal,negative,False,False,174.83333333333334,b
+195235,39,Acting and casting,positive,Acting and casting,positive,True,True,1668.8333333333333,b
+1494113,3,Horror and scare appeal,positive,Horror and scare appeal,positive,True,True,174.83333333333334,b
+1910882,0,Effects and animation|Plot and resolution,uncertain,Effects and animation,negative,True,False,126.83333333333333,b
+2534844,3,Humor,positive,Direction,positive,False,True,158.33333333333334,b
+2257257,5,Plot and resolution|Originality and adaptation,positive,Characterization,positive,False,True,166.0,b
+539814,8,Screenwriting and dialogue,positive,Screenwriting and dialogue,positive,True,True,105.83333333333333,b
+2424476,11,Cinematography and design,negative,Cinematography and design,negative,True,True,217.0,b
+595514,16,Humor,negative,Humor,negative,True,True,912.0,b
+751581,13,,negative,Music and sound,negative,False,True,290.6666666666667,b
+616906,2,Cinematography and design,positive,Cinematography and design,positive,True,True,217.0,b
+152820,14,Horror and scare appeal|Effects and animation,positive,Horror and scare appeal,positive,True,True,174.83333333333334,b
+1814650,5,Effects and animation|Cinematography and design|Horror and scare appeal,uncertain,Effects and animation,positive,True,False,126.83333333333333,b
+2000981,5,Humor,negative,Humor,negative,True,True,912.0,b
+335409,10,Characterization,positive,Characterization,positive,True,True,166.0,b
+2242329,11,Characterization,positive,Characterization,positive,True,True,166.0,b
+1418421,5,Cinematography and design,positive,Cinematography and design,positive,True,True,217.0,b
+1152375,10,Screenwriting and dialogue,uncertain,Direction,negative,False,False,158.33333333333334,b
+236328,18,Cinematography and design,positive,Cinematography and design,negative,True,False,217.0,b
+771082,8,Plot and resolution|Originality and adaptation,uncertain,Plot and resolution,negative,True,False,412.5,b
+2423679,4,Originality and adaptation,positive,Originality and adaptation,positive,True,True,221.0,b
+1175722,18,Humor,positive,Humor,positive,True,True,912.0,b
+626352,15,Originality and adaptation,negative,Originality and adaptation,negative,True,True,221.0,b
+1362437,13,Action set pieces,positive,Action set pieces,positive,True,True,62.0,b
+1254050,12,Direction|Music and sound,positive,Music and sound,positive,True,True,290.6666666666667,b
+1008847,16,Music and sound,negative,Music and sound,negative,True,True,290.6666666666667,b
+1494521,6,Screenwriting and dialogue|Characterization|Humor,positive,Screenwriting and dialogue,positive,True,True,105.83333333333333,b
+2452389,4,Characterization,negative,Characterization,negative,True,True,166.0,b
+2304040,3,Acting and casting|Humor,positive,Acting and casting,positive,True,True,1668.8333333333333,b
+415661,0,Pacing and runtime,uncertain,Pacing and runtime,negative,True,False,189.66666666666666,b
+1278527,6,Pacing and runtime|Horror and scare appeal,positive,Originality and adaptation,positive,False,True,221.0,b
+736859,19,Pacing and runtime|Direction|Plot and resolution,positive,Pacing and runtime,positive,True,True,189.66666666666666,b
+1210863,5,Plot and resolution|Originality and adaptation|Cinematography and design|Music and sound,positive,Cinematography and design,positive,True,True,217.0,b
+2385490,4,Characterization,uncertain,Characterization,negative,True,False,166.0,b
+2614181,0,Originality and adaptation,negative,Originality and adaptation,negative,True,True,221.0,b
+3336,10,Screenwriting and dialogue,negative,Screenwriting and dialogue,negative,True,True,105.83333333333333,b
+1338106,6,,uncertain,Plot and resolution,positive,False,False,412.5,b
+327585,4,,negative,Family audience fit,negative,False,True,113.0,b
+1376863,8,Pacing and runtime,negative,Pacing and runtime,negative,True,True,189.66666666666666,b
+512852,6,Music and sound|Plot and resolution,positive,Music and sound,positive,True,True,290.6666666666667,b
+2120157,1,Horror and scare appeal,negative,Horror and scare appeal,negative,True,True,174.83333333333334,b
+2287830,12,Action set pieces,positive,Action set pieces,positive,True,True,62.0,b
+1172433,9,,negative,Family audience fit,negative,False,True,113.0,b
+2243005,47,Plot and resolution,negative,Relationships and chemistry,positive,False,False,94.33333333333333,b
+899523,5,Acting and casting|Originality and adaptation,negative,Acting and casting,negative,True,True,1668.8333333333333,b
+2234628,15,Screenwriting and dialogue,negative,Screenwriting and dialogue,negative,True,True,105.83333333333333,b
+876110,5,Effects and animation,positive,Effects and animation,positive,True,True,126.83333333333333,b
+360519,1,Plot and resolution,positive,Plot and resolution,positive,True,True,412.5,b
+1348777,13,Direction,negative,Direction,negative,True,True,158.33333333333334,b
+977450,3,Characterization,uncertain,Characterization,negative,True,False,166.0,b
+2107928,12,Humor,positive,Humor,negative,True,False,912.0,b
+2265175,1,Humor|Plot and resolution,positive,Humor,positive,True,True,912.0,b
+536307,4,Music and sound,positive,Music and sound,positive,True,True,290.6666666666667,b
+449950,5,Direction,positive,Direction,positive,True,True,158.33333333333334,b

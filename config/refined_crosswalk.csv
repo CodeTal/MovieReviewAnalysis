@@ -1,0 +1,97 @@
+reference_topic_id,aspect,decision
+0,,"Overall quality, expectations, viewing advice or general response"
+1,Horror and scare appeal,Aspect-bearing topic
+2,,Mixed evaluation targets within the cluster
+3,Originality and adaptation,Aspect-bearing topic
+4,Humor,Aspect-bearing topic
+5,,"Overall quality, expectations, viewing advice or general response"
+6,,"Overall quality, expectations, viewing advice or general response"
+7,,"Mixed commentary on ideas, social issues, characters or general intelligence"
+8,Humor,Aspect-bearing topic
+9,,"Overall quality, expectations, viewing advice or general response"
+10,,"Overall quality, expectations, viewing advice or general response"
+11,,"Mixed commentary on ideas, social issues, characters or general intelligence"
+12,Plot and resolution,Aspect-bearing topic
+13,,Mixed evaluation targets within the cluster
+14,Plot and resolution,Aspect-bearing topic
+15,Acting and casting,Aspect-bearing topic
+16,Acting and casting,Aspect-bearing topic
+17,Plot and resolution,Aspect-bearing topic
+18,,"Overall quality, expectations, viewing advice or general response"
+19,,"Overall quality, expectations, viewing advice or general response"
+20,Humor,Aspect-bearing topic
+21,,"Genre, setting, people or plot synopsis mixed with evaluation"
+22,Acting and casting,Aspect-bearing topic
+23,,"Mixed commentary on ideas, social issues, characters or general intelligence"
+24,,"Genre, setting, people or plot synopsis mixed with evaluation"
+25,,"Overall quality, expectations, viewing advice or general response"
+26,Direction,Aspect-bearing topic
+27,,Mixed evaluation targets within the cluster
+28,Acting and casting,Aspect-bearing topic
+29,,"Overall quality, expectations, viewing advice or general response"
+30,,"Overall quality, expectations, viewing advice or general response"
+31,,"Overall quality, expectations, viewing advice or general response"
+32,,"Overall quality, expectations, viewing advice or general response"
+33,,Mixed evaluation targets within the cluster
+34,,"Genre, setting, people or plot synopsis mixed with evaluation"
+35,,"Overall quality, expectations, viewing advice or general response"
+36,Family audience fit,Aspect-bearing topic
+37,,"Genre, setting, people or plot synopsis mixed with evaluation"
+38,Acting and casting,Aspect-bearing topic
+39,,"Mixed commentary on ideas, social issues, characters or general intelligence"
+40,,"Mixed commentary on ideas, social issues, characters or general intelligence"
+41,Pacing and runtime,Aspect-bearing topic
+42,,"Overall quality, expectations, viewing advice or general response"
+43,,"Genre, setting, people or plot synopsis mixed with evaluation"
+44,,Mixed evaluation targets within the cluster
+45,,Mixed evaluation targets within the cluster
+46,,"Overall quality, expectations, viewing advice or general response"
+47,Characterization,Aspect-bearing topic
+48,Acting and casting,Aspect-bearing topic
+49,,"Genre, setting, people or plot synopsis mixed with evaluation"
+50,Relationships and chemistry,Aspect-bearing topic
+51,,"Overall quality, expectations, viewing advice or general response"
+52,,Mixed evaluation targets within the cluster
+53,Music and sound,Aspect-bearing topic
+54,Acting and casting,Aspect-bearing topic
+55,Humor,Aspect-bearing topic
+56,Acting and casting,Aspect-bearing topic
+57,Effects and animation,Aspect-bearing topic
+58,,"Overall quality, expectations, viewing advice or general response"
+59,,"Genre, setting, people or plot synopsis mixed with evaluation"
+60,,"Overall quality, expectations, viewing advice or general response"
+61,,"Overall quality, expectations, viewing advice or general response"
+62,Cinematography and design,Aspect-bearing topic
+63,,Mixed evaluation targets within the cluster
+64,Cinematography and design,Aspect-bearing topic
+65,,"Genre, setting, people or plot synopsis mixed with evaluation"
+66,,"Genre, setting, people or plot synopsis mixed with evaluation"
+67,,"Overall quality, expectations, viewing advice or general response"
+68,Acting and casting,Aspect-bearing topic
+69,,"Genre, setting, people or plot synopsis mixed with evaluation"
+70,,"Overall quality, expectations, viewing advice or general response"
+71,,"Mixed commentary on ideas, social issues, characters or general intelligence"
+72,,Mixed evaluation targets within the cluster
+73,,Mixed evaluation targets within the cluster
+74,Humor,Aspect-bearing topic
+75,Action set pieces,Aspect-bearing topic
+76,Originality and adaptation,Aspect-bearing topic
+77,,Genre or comparison broadly described; weak identification of a specific craft
+78,,Mixed evaluation targets within the cluster
+79,Acting and casting,Aspect-bearing topic
+80,Acting and casting,Aspect-bearing topic
+81,Originality and adaptation,Aspect-bearing topic
+82,,Mixed evaluation targets within the cluster
+83,Screenwriting and dialogue,Aspect-bearing topic
+84,Music and sound,Aspect-bearing topic
+85,Music and sound,Aspect-bearing topic
+86,,"Overall quality, expectations, viewing advice or general response"
+87,,"Mixed commentary on ideas, social issues, characters or general intelligence"
+88,,Mixed evaluation targets within the cluster
+89,,"Genre, setting, people or plot synopsis mixed with evaluation"
+90,,Mixed evaluation targets within the cluster
+91,,Genre or comparison broadly described; weak identification of a specific craft
+92,,"Genre, setting, people or plot synopsis mixed with evaluation"
+93,Pacing and runtime,Aspect-bearing topic
+94,Plot and resolution,Aspect-bearing topic
+95,,"Overall quality, expectations, viewing advice or general response"

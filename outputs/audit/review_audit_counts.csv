@@ -1,0 +1,15 @@
+rater,review_sign,judgment,n
+a,negative,mixed,3
+a,negative,negative,15
+a,negative,positive,1
+a,negative,unclear,1
+a,positive,mixed,1
+a,positive,negative,1
+a,positive,positive,18
+b,negative,mixed,3
+b,negative,negative,15
+b,negative,positive,1
+b,negative,unclear,1
+b,positive,mixed,1
+b,positive,negative,1
+b,positive,positive,18

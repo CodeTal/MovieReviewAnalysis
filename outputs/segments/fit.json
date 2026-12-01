@@ -1,0 +1,46 @@
+{
+  "seed": 202112,
+  "duplicate_user_movie_rows": 40405,
+  "sampled_users": 41089,
+  "sampled_distinct_movies": 50463,
+  "unique_sampled_ratings": 4709555,
+  "sampled_training_ratings": 3532950,
+  "sampled_heldout_ratings": 1176605,
+  "supported_movies": 4000,
+  "segmented_users": 17231,
+  "segmented_training_ratings": 3170067,
+  "segmented_heldout_ratings": 1052413,
+  "k": 2,
+  "svd_components": 10,
+  "svd_explained_variance": 0.05346103757619858,
+  "split_history_eligible_users": 15309,
+  "split_history_agreement": 0.7308119406884839,
+  "split_history_ari": 0.2130349268543853,
+  "baseline_rmse": 0.8615123545045851,
+  "segment_rmse": 0.8507261726831823,
+  "rmse_improvement_user_bootstrap_ci": [
+    0.010153995009375003,
+    0.011423243266920454
+  ],
+  "rating_disagreement": {
+    "raw_rating": {
+      "movies": 5569,
+      "ratings": 968462,
+      "between_fraction": 0.04271465752844782,
+      "ci": [
+        0.04072204371988259,
+        0.044984533911766954
+      ]
+    },
+    "user_bias_adjusted_rating": {
+      "movies": 5569,
+      "ratings": 968462,
+      "between_fraction": 0.027688586235620736,
+      "ci": [
+        0.026141933666508032,
+        0.029306772575553714
+      ]
+    }
+  },
+  "missing_prespecified_tagdl_tags": []
+}

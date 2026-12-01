@@ -1,0 +1,92 @@
+{
+  "comparison": "Independent full rebuild on the same machine from source, frozen model weights, seeds and adjudications. Compressed tabular files are hashed after decompression.",
+  "python": "3.11.18",
+  "architecture": "arm64",
+  "files": {
+    "outputs/baseline/review_topics.npy": {
+      "reference_sha256": "b2e29543ef2c5465865ebc532c0bda4f2792920297c4365df0075b1370bab6d7",
+      "fresh_sha256": "b2e29543ef2c5465865ebc532c0bda4f2792920297c4365df0075b1370bab6d7",
+      "identical": true
+    },
+    "outputs/baseline/topics.csv": {
+      "reference_sha256": "8d5a568e027ccb9220a75d17c625c53a94eb226cdb44369aede00943e76fbb43",
+      "fresh_sha256": "8d5a568e027ccb9220a75d17c625c53a94eb226cdb44369aede00943e76fbb43",
+      "identical": true
+    },
+    "outputs/baseline/matched_semantic_topics.csv": {
+      "reference_sha256": "aecb8fdc5f7394d034d6807ff32dd5130c9b57ecdf048a64ce3e8cba65420888",
+      "fresh_sha256": "aecb8fdc5f7394d034d6807ff32dd5130c9b57ecdf048a64ce3e8cba65420888",
+      "identical": true
+    },
+    "outputs/refined/selected_reviews.jsonl.gz": {
+      "reference_sha256": "e59d17686f1a4082b178f2c4bcb18201ef6994db59858ea1cbf9939c52eea12d",
+      "fresh_sha256": "e59d17686f1a4082b178f2c4bcb18201ef6994db59858ea1cbf9939c52eea12d",
+      "identical": true
+    },
+    "outputs/refined/mask_string_audit.csv": {
+      "reference_sha256": "4dc9bc9371c112f999fc0f58c148e7c454e4aee43de9aacd73b4a063a7cd84ac",
+      "fresh_sha256": "4dc9bc9371c112f999fc0f58c148e7c454e4aee43de9aacd73b4a063a7cd84ac",
+      "identical": true
+    },
+    "outputs/refined/sentence_topics.csv.gz": {
+      "reference_sha256": "926493f0bd95837f05b4cc4a5d3a28ee4c2106ce61f38fcb3f433e7cf3fa8545",
+      "fresh_sha256": "926493f0bd95837f05b4cc4a5d3a28ee4c2106ce61f38fcb3f433e7cf3fa8545",
+      "identical": true
+    },
+    "outputs/refined/aspect_evidence.csv.gz": {
+      "reference_sha256": "99761af76712b25a804fb3cf3ac4174ab0dacc290e79f9723c7df1e1407dad20",
+      "fresh_sha256": "99761af76712b25a804fb3cf3ac4174ab0dacc290e79f9723c7df1e1407dad20",
+      "identical": true
+    },
+    "outputs/refined/aspects_final.csv.gz": {
+      "reference_sha256": "423a3fa8174a5f784b9f75132b8d1fac0166eeab8eb8047cc9083fc25bbcc089",
+      "fresh_sha256": "423a3fa8174a5f784b9f75132b8d1fac0166eeab8eb8047cc9083fc25bbcc089",
+      "identical": true
+    },
+    "outputs/refined/codebook_final.csv": {
+      "reference_sha256": "2a53e12c0af679f6e5faf389d35220b3f3ee8e5a960bbe5412fbbf24f6b39326",
+      "fresh_sha256": "2a53e12c0af679f6e5faf389d35220b3f3ee8e5a960bbe5412fbbf24f6b39326",
+      "identical": true
+    },
+    "outputs/audit/verified_aspect_audit_summary.csv": {
+      "reference_sha256": "ec010fe542a75a3da12e2cd3748212a83a3c17b1981447818d38821b82b6c548",
+      "fresh_sha256": "ec010fe542a75a3da12e2cd3748212a83a3c17b1981447818d38821b82b6c548",
+      "identical": true
+    },
+    "outputs/main/divergence.csv": {
+      "reference_sha256": "bd9f12876843a8116714c576b89bfb738ab6313c85e14cab6dd567147138d563",
+      "fresh_sha256": "bd9f12876843a8116714c576b89bfb738ab6313c85e14cab6dd567147138d563",
+      "identical": true
+    },
+    "outputs/main/matched_comparison.csv": {
+      "reference_sha256": "6a175899867c06008c4f17e98cf81fd7f668e47462316ff63a9823ccd46fa101",
+      "fresh_sha256": "6a175899867c06008c4f17e98cf81fd7f668e47462316ff63a9823ccd46fa101",
+      "identical": true
+    },
+    "outputs/segments/assignments.csv.gz": {
+      "reference_sha256": "97d2a097d44ba6610db1f5f1e56afa7e69601972086b50835f8b1d07abd587bd",
+      "fresh_sha256": "97d2a097d44ba6610db1f5f1e56afa7e69601972086b50835f8b1d07abd587bd",
+      "identical": true
+    },
+    "outputs/segments/fit.json": {
+      "reference_sha256": "4c147b74b49ca9bbb8933b96c8e23480ba1ab43ca56ac86f58c88715a760b3b5",
+      "fresh_sha256": "4c147b74b49ca9bbb8933b96c8e23480ba1ab43ca56ac86f58c88715a760b3b5",
+      "identical": true
+    },
+    "outputs/segments/aspect_entropy.csv": {
+      "reference_sha256": "7835fcaf8ebd952f446dfaacf44b136efb4d4e7083249fcb4de57ac3bbef48bb",
+      "fresh_sha256": "7835fcaf8ebd952f446dfaacf44b136efb4d4e7083249fcb4de57ac3bbef48bb",
+      "identical": true
+    },
+    "outputs/segments/segment_aspect_contrasts.csv": {
+      "reference_sha256": "fb7a48990c1b209fe797a7143cf13954dba7912989f311dd81d46c6e14f5386a",
+      "fresh_sha256": "fb7a48990c1b209fe797a7143cf13954dba7912989f311dd81d46c6e14f5386a",
+      "identical": true
+    },
+    "output/pdf/movie-review-findings.pdf": {
+      "reference_sha256": "4527b717f58c66bf3f407ddf50f17ec3d6837298602e057521c6060445c6fa25",
+      "fresh_sha256": "4527b717f58c66bf3f407ddf50f17ec3d6837298602e057521c6060445c6fa25",
+      "identical": true
+    }
+  }
+}

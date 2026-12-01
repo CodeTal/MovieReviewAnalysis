@@ -1,0 +1,3 @@
+review_sign,selected_reviews,coded_reviews,coded_sentences,coded_median_mentions_per_nonempty_review,concordant_reviews,concordant_sentences,concordant_median_mentions_per_nonempty_review
+negative,10478,6568,13179,2.0,5055,8073,1.0
+positive,10478,7476,16298,2.0,6876,13296,2.0

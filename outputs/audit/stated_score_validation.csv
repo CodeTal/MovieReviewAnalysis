@@ -1,0 +1,16 @@
+selected,stated_sign,predicted_sign,reviews
+False,intermediate,negative,214
+False,intermediate,positive,329
+False,intermediate,uncertain,91
+False,negative,negative,370
+False,negative,positive,59
+False,negative,uncertain,32
+False,positive,negative,111
+False,positive,positive,2392
+False,positive,uncertain,157
+True,intermediate,negative,277
+True,intermediate,positive,153
+True,negative,negative,294
+True,negative,positive,27
+True,positive,negative,201
+True,positive,positive,763

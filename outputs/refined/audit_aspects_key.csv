@@ -1,0 +1,76 @@
+review_id,sentence_id,aspect,sentence_sign,topic_id
+1043250,17,Relationships and chemistry,positive,50
+527930,8,Humor,negative,4
+563226,8,Plot and resolution,negative,17
+280657,18,Originality and adaptation,positive,76
+773618,44,Cinematography and design,positive,62
+829572,15,Action set pieces,positive,75
+1000003,10,Humor,positive,4
+425611,13,Direction,positive,26
+375622,26,Relationships and chemistry,positive,50
+1422422,31,Music and sound,positive,53
+1308238,9,Cinematography and design,positive,64
+389597,2,Pacing and runtime,negative,93
+377214,6,Characterization,positive,47
+2160758,5,Plot and resolution,negative,17
+947671,5,Action set pieces,positive,75
+566231,4,Action set pieces,positive,75
+1114532,4,Humor,positive,8
+1010984,1,Horror and scare appeal,negative,1
+2296834,3,Effects and animation,negative,57
+781538,22,Pacing and runtime,positive,41
+673373,9,Direction,negative,26
+1193512,14,Plot and resolution,negative,14
+1401221,2,Effects and animation,negative,57
+2115968,12,Music and sound,positive,53
+309842,27,Action set pieces,negative,75
+2507707,25,Horror and scare appeal,positive,1
+1936362,4,Direction,positive,26
+779333,1,Cinematography and design,positive,62
+2084922,0,Music and sound,positive,85
+146165,5,Cinematography and design,positive,64
+69288,6,Plot and resolution,negative,12
+2003774,33,Relationships and chemistry,positive,50
+2514903,5,Characterization,negative,47
+587405,4,Characterization,positive,47
+577005,6,Characterization,positive,47
+186129,2,Screenwriting and dialogue,negative,83
+2487138,2,Direction,positive,26
+582076,16,Effects and animation,positive,57
+2495167,2,Horror and scare appeal,negative,1
+1553427,13,Screenwriting and dialogue,positive,83
+2418923,1,Humor,positive,4
+225426,1,Family audience fit,negative,36
+228827,6,Family audience fit,positive,36
+1791195,3,Screenwriting and dialogue,positive,83
+701225,3,Pacing and runtime,positive,41
+736859,22,Music and sound,positive,53
+1028027,3,Family audience fit,positive,36
+1911625,3,Cinematography and design,positive,62
+2586659,7,Effects and animation,positive,57
+1316373,1,Pacing and runtime,positive,93
+1876085,4,Acting and casting,positive,28
+758121,4,Direction,positive,26
+616052,25,Originality and adaptation,positive,3
+182839,2,Acting and casting,uncertain,54
+476301,7,Acting and casting,negative,38
+256003,7,Screenwriting and dialogue,negative,83
+850496,8,Acting and casting,negative,15
+2597562,19,Music and sound,positive,53
+1950823,0,Plot and resolution,negative,17
+2589057,29,Originality and adaptation,negative,3
+2590460,6,Family audience fit,positive,36
+2141422,10,Relationships and chemistry,positive,50
+1403526,2,Pacing and runtime,negative,41
+44840,10,Relationships and chemistry,negative,50
+2496624,0,Horror and scare appeal,negative,1
+2330690,23,Originality and adaptation,negative,3
+522988,17,Humor,positive,55
+116613,2,Family audience fit,positive,36
+220262,4,Originality and adaptation,positive,3
+35985,1,Acting and casting,positive,68
+707256,27,Screenwriting and dialogue,negative,83
+568878,34,Effects and animation,negative,57
+643763,1,Horror and scare appeal,positive,1
+2156989,13,Action set pieces,negative,75
+518112,1,Characterization,negative,47

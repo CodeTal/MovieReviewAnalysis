@@ -1,0 +1,8 @@
+{
+  "sentences": 104552,
+  "assigned": 41363,
+  "unassigned": 63189,
+  "aspects": 15,
+  "n_topics": 96,
+  "min_centroid_match": 1.0
+}
